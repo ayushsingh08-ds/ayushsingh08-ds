@@ -3,10 +3,10 @@
   "auth": "token",
   "fetched_at": "2026-12-16",
   "checked_at": "2026-12-16",
-  "public_repos": 17,
+  "public_repos": 18,
   "followers": 36,
   "stars": 75,
-  "language_count": 6,
+  "language_count": 7,
   "languages": [
     {
       "name": "Python",
@@ -21,11 +21,11 @@
       "repos": 2
     },
     {
-      "name": "TypeScript",
+      "name": "Dart",
       "repos": 1
     },
     {
-      "name": "Go",
+      "name": "Java",
       "repos": 1
     }
   ]
